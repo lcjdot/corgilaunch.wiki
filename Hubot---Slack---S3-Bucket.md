@@ -1,7 +1,7 @@
 Welcome to the corgilaunch wiki!
-# Hubot with Slack Accessing Images on AWS S3 Bucket # 
+# Hubot with Slack Accessing Images on AWS S3 Bucket
 
-## The Issue & The Errors ## 
+## The Issue & The Errors 
 So if anyone is using **hubot** with a **slack adapter** and hosting **images** on **S3** and is getting error messages like the following when accessing the images on your slack channel:
 <Error>
 <Code>AccessDenied</Code>
@@ -12,7 +12,7 @@ So if anyone is using **hubot** with a **slack adapter** and hosting **images** 
 </HostId>
 </Error>
 
-## S3 Bucket with Images ##  
+## S3 Bucket with Images  
 Below is the fix that allowed our images to FINALLY be accessible:
 1. START WITH AN EMPTY BUCKET!
 2. Click on the Permissions down arrow.
